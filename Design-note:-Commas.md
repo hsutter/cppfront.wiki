@@ -11,7 +11,7 @@ The major advantage of allowing **adding** an "extra" trailing delimiter is to m
 
 For example, given:
 
-```
+```cpp
 data1: vector = (
     111,
     -99,
@@ -49,7 +49,7 @@ For these reasons, Cpp2 allows **adding** trailing commas in all lists.
 
 All the above advantages of allowing **adding** a trailing delimiter are conversely weaknesses of allowing **omitting** a trailing delimiter. For example (as Raymond's article points out in the last postscript):
 
-```
+```cpp
 func: () = {
     x = 1;
     y = 2;
@@ -85,5 +85,4 @@ We can look at "oh look, it's optional to write the final delimiter" from two pe
 2. **"Always optional."** From this view, the final `,` or `;` can always be **omitted**, so we would make it **optional** in grammar productions that currently **require** it. This has the drawbacks of the second example above.
 
 Cpp2 is pursuing the path of doing (1), **"always allowed."**
-
 
