@@ -2,7 +2,7 @@ Welcome to the cppfront wiki!
 
 This wiki collects some Cpp2 language design notes, and links to related projects.
 
-## Cpp2 documentation is [available here](https://hsutter.github.io/cppfront/)
+## Cpp2 and cppfront documentation is [available here](https://hsutter.github.io/cppfront/)
 
 ## Design notes
 
