@@ -64,8 +64,8 @@ gunc: () = {
 ```
 
 - to change the order of lines of code, `func` can always just reorder whole lines, `gunc` can't
-- to append a new statement,  `func` can just add a new whole line without changing any existing lines, `func` can't
-- if two commits each append a new statement, in `func` it's an easy merge conflict to resolve by accepting both edits in full, in `func` it requires hand-editing
+- to append a new statement,  `func` can just add a new whole line without changing any existing lines, `gunc` can't
+- if two commits each append a new statement, in `func` it's an easy merge conflict to resolve by accepting both edits in full, in `gunc` it requires hand-editing
 
 There's also an impact on language evolution in omitting `;` on the final statement/expression of a function body. Here's the experience I know of with that feature in other major languages that allow omitting the last `;`:
 
