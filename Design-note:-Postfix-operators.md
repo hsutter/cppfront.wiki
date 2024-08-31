@@ -1,6 +1,6 @@
 ### Q: Why are most Cpp2 unary operators postfix?
 
-### A: (1) Because it's WYSIWYG: The order in which we read and write the code is the same as the order of execution. (2) Additionally, for pointers specifically, because of the Cpp2 design stake that "declaration follows use."
+### A: (1) Because it's WYSIWYG: The order in which we read and write the code is the same as the order of execution. (2) Additionally, for pointers and addresses specifically, because of the Cpp2 design stake that "declaration and use are consistent."
 
 _Note: This is the writeup that [I promised in the CppCon 2022 talk](https://youtube.com/clip/Ugkx41OueUnrALofwYA6H3V8CTuoItgnjvaz)._
 
@@ -55,7 +55,7 @@ When you have postfix `*`, there's no need for a separate `->` operator, because
 
 ### The exceptions: What about `!`, `-`, and `+` ?
 
-As already stated, I think it would be perfectly consistent to have all operators be postfix, because that follows the order of execution.
+I've made the case that it would be consistent to have all unary operators be postfix, because that follows the order of execution, and (for pointer/address operators) makes declaration order consistent with use order.
 
 But (and this is a major usability "but"), there are two cases that are so common that they are hard to change, especially because changing them would not be solving a safety or simplicity problem with today's C++, and so would be arguably-gratuitous divergences from today's C++. The two cases are:
 
