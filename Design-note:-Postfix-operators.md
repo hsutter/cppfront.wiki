@@ -21,7 +21,7 @@ What is the type of `f`? of `f(42)`?
 
 That was a good warmup. Now consider this function:
 
-    f: (i:int) -> * (:int) -> string = {/*...*/}
+    f: (i:int) -> * (j:int) -> string = {/*...*/}
 
 This reads left to right:
 - `f` is type `(int) -> * (int) -> string`, a function that takes an `int` and returns a pointer to a function that takes an `int` and returns a `string`. And we just said exactly that in code.
