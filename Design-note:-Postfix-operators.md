@@ -1,6 +1,6 @@
 ### Q: Why are most Cpp2 unary operators postfix?
 
-### A: (1) Because it's WYSIWYG: The order in which we read and write the code is the same as the order of execution. (2) Additionally, for pointers and addresses specifically, because of the Cpp2 design stake that "declaration and use are consistent."
+### A: (1) Because it's WYSIWYG: The order in which we read and write the code is the same as the order of execution. (2) Additionally, for pointers and addresses specifically, because of the Cpp2 design stake that "declaration order and use order are consistent."
 
 _Note: This is the writeup that [I promised in the CppCon 2022 talk](https://youtube.com/clip/Ugkx41OueUnrALofwYA6H3V8CTuoItgnjvaz)._
 
